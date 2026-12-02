@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Projects | Your Name</title>
+  <meta name="description" content="All engineering projects, with summaries and links to full documentation.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="../index.html">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="5" width="14" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M9 1v4M15 1v4M9 19v4M15 19v4M1 9h4M1 15h4M19 9h4M19 15h4" stroke="#b45f24" stroke-width="2"/></svg>
+      Your Name
+    </a>
+    <nav class="nav" aria-label="Main">
+      <a href="../index.html">Home</a>
+      <a href="index.html" aria-current="page">Projects</a>
+      <a href="../about.html">About</a>
+      <a href="../assets/resume.pdf">Resume</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="band">
+    <div class="wrap">
+      <div class="head">
+        <div>
+          <h1>Projects</h1>
+          <p>Each project has a summary page with visuals and tools, plus a link to its full documentation.</p>
+        </div>
+      </div>
+
+      <!--
+        PROJECT HOME
+        One card per project. To add one:
+          1. Copy projects/project-template.html → projects/your-project-name.html
+          2. Copy a card below, point href at the new file, fill in title/summary/tags/status/date
+          3. Put the cover image in assets/img/your-project-name/ and swap the .slot div for:
+             <img src="../assets/img/your-project-name/cover.jpg" alt="Short description">
+        Status: class="status" = Complete (green), class="status wip" = In progress (copper)
+        Order: best/most recent first.
+      -->
+      <div class="grid">
+
+        <a class="card" href="project-template.html">
+          <div class="slot">Cover image · 16:10</div>
+          <div class="body">
+            <h3>Project title</h3>
+            <p class="ph">One-sentence summary of what it is and why it matters.</p>
+            <ul class="tags"><li>Tool</li><li>Tool</li><li>Tool</li></ul>
+            <div class="meta"><span class="status">Complete</span><span class="note">Month YYYY</span></div>
+          </div>
+        </a>
+
+        <a class="card" href="project-template.html">
+          <div class="slot">Cover image · 16:10</div>
+          <div class="body">
+            <h3>Project title</h3>
+            <p class="ph">One-sentence summary of what it is and why it matters.</p>
+            <ul class="tags"><li>Tool</li><li>Tool</li><li>Tool</li></ul>
+            <div class="meta"><span class="status">Complete</span><span class="note">Month YYYY</span></div>
+          </div>
+        </a>
+
+        <a class="card" href="project-template.html">
+          <div class="slot">Cover image · 16:10</div>
+          <div class="body">
+            <h3>Project title</h3>
+            <p class="ph">One-sentence summary of what it is and why it matters.</p>
+            <ul class="tags"><li>Tool</li><li>Tool</li><li>Tool</li></ul>
+            <div class="meta"><span class="status wip">In progress</span><span class="note">Month YYYY</span></div>
+          </div>
+        </a>
+
+        <a class="card" href="project-template.html">
+          <div class="slot">Cover image · 16:10</div>
+          <div class="body">
+            <h3>Project title</h3>
+            <p class="ph">One-sentence summary of what it is and why it matters.</p>
+            <ul class="tags"><li>Tool</li><li>Tool</li><li>Tool</li></ul>
+            <div class="meta"><span class="status wip">In progress</span><span class="note">Month YYYY</span></div>
+          </div>
+        </a>
+
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <span>© <span id="yr">2026</span> Your Name</span>
+    <span class="links"><a href="mailto:you@example.com">Email</a><a href="https://www.linkedin.com/">LinkedIn</a><a href="https://github.com/">GitHub</a></span>
+  </div>
+</footer>
+<script>{const y=document.getElementById('yr');if(y)y.textContent=new Date().getFullYear();}</script>
+</body>
+</html>

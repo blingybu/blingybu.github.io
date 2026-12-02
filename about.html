@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>About | Your Name</title>
+  <meta name="description" content="Background, interests, skills, coursework, and certifications.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="index.html">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="5" width="14" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M9 1v4M15 1v4M9 19v4M15 19v4M1 9h4M1 15h4M19 9h4M19 15h4" stroke="#b45f24" stroke-width="2"/></svg>
+      Your Name
+    </a>
+    <nav class="nav" aria-label="Main">
+      <a href="index.html">Home</a>
+      <a href="projects/index.html">Projects</a>
+      <a href="about.html" aria-current="page">About</a>
+      <a href="assets/resume.pdf">Resume</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <!-- INTRO: headshot + bio. Replace the .slot with <img src="assets/img/headshot.jpg" alt="Your Name" style="border-radius:50%;aspect-ratio:1;object-fit:cover"> -->
+  <section class="band">
+    <div class="wrap about-top">
+      <div class="slot">Headshot</div>
+      <div>
+        <h1>About me</h1>
+        <p class="ph">Paragraph 1: who you are. Major, school, expected graduation, and the kind of engineering you're aiming for.</p>
+        <p class="ph">Paragraph 2: why. What pulled you into EE and what keeps you interested. Keep it specific to you.</p>
+        <p class="ph">Paragraph 3: what you're working on now and what kind of internship or role you're looking for.</p>
+        <div class="btns">
+          <a class="btn primary" href="assets/resume.pdf">Download resume</a>
+          <a class="btn" href="projects/index.html">See my projects</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section class="band alt">
+    <div class="wrap">
+      <h2>Skills</h2>
+      <div class="cols">
+        <div class="box"><h3>Hardware &amp; design</h3><ul class="tags"><li>Skill</li><li>Skill</li><li>Skill</li></ul></div>
+        <div class="box"><h3>Programming</h3><ul class="tags"><li>Language</li><li>Language</li><li>Tool</li></ul></div>
+        <div class="box"><h3>Lab &amp; fabrication</h3><ul class="tags"><li>Equipment</li><li>Equipment</li><li>Process</li></ul></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE & INVOLVEMENT -->
+  <section class="band">
+    <div class="wrap">
+      <h2>Experience &amp; involvement</h2>
+      <ul class="list">
+        <li><span><strong>Role</strong> · Organization <span class="ph">(one line on what you did)</span></span><span>Mon YYYY – Present</span></li>
+        <li><span><strong>Role</strong> · Organization <span class="ph">(one line on what you did)</span></span><span>Mon YYYY – Mon YYYY</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- COURSEWORK + CERTIFICATIONS & HONORS. Promote certifications to their own page only once you have 3+ that matter. -->
+  <section class="band alt">
+    <div class="wrap cols">
+      <div class="box">
+        <h3>Relevant coursework</h3>
+        <ul>
+          <li class="ph">Course name</li>
+          <li class="ph">Course name</li>
+          <li class="ph">Course name</li>
+        </ul>
+      </div>
+      <div class="box">
+        <h3>Certifications &amp; honors</h3>
+        <ul class="list">
+          <li><span class="ph">Certification or award</span><span>YYYY</span></li>
+          <li><span class="ph">Certification or award</span><span>YYYY</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- BEYOND ENGINEERING (optional; keep it to 2–3 lines) -->
+  <section class="band">
+    <div class="wrap prose">
+      <h2>Outside of engineering</h2>
+      <p class="ph">Two or three lines on interests that say something about you. Optional. Cut this section if it doesn't add anything.</p>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <span>© <span id="yr">2026</span> Your Name</span>
+    <span class="links"><a href="mailto:you@example.com">Email</a><a href="https://www.linkedin.com/">LinkedIn</a><a href="https://github.com/">GitHub</a></span>
+  </div>
+</footer>
+<script>{const y=document.getElementById('yr');if(y)y.textContent=new Date().getFullYear();}</script>
+</body>
+</html>

@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Change the title to the project name -->
+  <title>Project Title | Your Name</title>
+  <meta name="description" content="Project summary, visuals, tools, and link to full documentation.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+</head>
+<body>
+<!--
+  PROJECT PAGE TEMPLATE
+  Copy this file for each project (e.g. projects/esp8266-pcb.html).
+  This page is the OVERVIEW: what it is, visuals, tools, highlights.
+  The deep dive lives in your separate project documentation (linked in the box near the bottom).
+  Anything with class="ph" is placeholder text. Write your content, then delete class="ph".
+  Images: put them in assets/img/<project-name>/ and replace each <div class="slot">…</div> with
+    <img src="../assets/img/<project-name>/file.jpg" alt="What the image shows">
+  Delete any section you don't need. A short, sharp page beats a padded one.
+-->
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="../index.html">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="5" width="14" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M9 1v4M15 1v4M9 19v4M15 19v4M1 9h4M1 15h4M19 9h4M19 15h4" stroke="#b45f24" stroke-width="2"/></svg>
+      Your Name
+    </a>
+    <nav class="nav" aria-label="Main">
+      <a href="../index.html">Home</a>
+      <a href="index.html" aria-current="page">Projects</a>
+      <a href="../about.html">About</a>
+      <a href="../assets/resume.pdf">Resume</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <!-- HEADER -->
+  <section class="band proj-head">
+    <div class="wrap">
+      <div class="crumbs"><a href="index.html">Projects</a> / Project title</div>
+      <h1>Project title</h1>
+      <p class="sum ph">One or two sentences: what you built, what problem it solves, and the headline result.</p>
+      <div class="row">
+        <span class="status">Complete</span><!-- or: <span class="status wip">In progress</span> -->
+        <span class="note">Month YYYY – Month YYYY</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- HERO VISUAL: best single photo/render, or a short demo video:
+       <video src="../assets/img/<project>/demo.mp4" controls muted playsinline poster="../assets/img/<project>/poster.jpg" style="width:100%;border-radius:10px"></video> -->
+  <section class="band" style="padding-top:0">
+    <div class="wrap">
+      <div class="slot wide">Hero image or demo video · 16:8</div>
+    </div>
+  </section>
+
+  <!-- OVERVIEW + QUICK FACTS -->
+  <section class="band" style="padding-top:0">
+    <div class="wrap split">
+      <div class="prose">
+        <h2>Overview</h2>
+        <p class="ph">What is this project and why did you build it? Give the context (class, club, personal), the goal, and any constraints (budget, time, parts).</p>
+        <p class="ph">What did you actually build? Describe the system at a high level in a short paragraph. Save the details for the documentation.</p>
+
+        <h2>How it works</h2>
+        <p class="ph">Plain-language explanation of the design. A block diagram or schematic screenshot belongs right below this.</p>
+        <div class="slot sq" style="margin-bottom:1em">Block diagram / schematic</div>
+      </div>
+
+      <aside class="facts" aria-label="Project facts">
+        <h3>Quick facts</h3>
+        <dl>
+          <dt>Role</dt><dd class="ph">What you owned</dd>
+          <dt>Team</dt><dd class="ph">Solo / with …</dd>
+          <dt>Context</dt><dd class="ph">Personal / course / club</dd>
+          <dt>Timeline</dt><dd class="ph">~X weeks</dd>
+          <dt>Status</dt><dd class="ph">Complete</dd>
+        </dl>
+        <div class="tools">
+          <div class="note" style="margin-bottom:8px">Tools &amp; skills</div>
+          <ul class="tags"><li>Tool</li><li>Tool</li><li>Language</li><li>Skill</li></ul>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <!-- VISUALS -->
+  <section class="band alt">
+    <div class="wrap">
+      <h2>Visuals</h2>
+      <div class="gallery">
+        <figure><div class="slot sq">Image</div><figcaption class="ph">Caption: what this shows.</figcaption></figure>
+        <figure><div class="slot sq">Image</div><figcaption class="ph">Caption: what this shows.</figcaption></figure>
+        <figure><div class="slot sq">Image</div><figcaption class="ph">Caption: what this shows.</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- HIGHLIGHTS -->
+  <section class="band">
+    <div class="wrap">
+      <h2>Highlights</h2>
+      <div class="trio">
+        <div><h3>Challenge</h3><p class="ph">The hardest problem you hit.</p></div>
+        <div><h3>Approach</h3><p class="ph">How you diagnosed and solved it.</p></div>
+        <div><h3>Result</h3><p class="ph">What happened, with numbers where you have them.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" style="padding-top:0">
+    <div class="wrap prose">
+      <h2>What I learned</h2>
+      <p class="ph">Two or three takeaways, plus what you'd do differently next time.</p>
+    </div>
+  </section>
+
+  <!-- DOCUMENTATION LINK: point href at your full project doc
+       (Google Doc set to "Anyone with the link can view", a PDF in /docs, or a GitHub README) -->
+  <section class="band" style="padding-top:0">
+    <div class="wrap">
+      <div class="docbox">
+        <div>
+          <h3 style="margin:0 0 4px">Full project documentation</h3>
+          <p>Design decisions, calculations, test results, and build log.</p>
+        </div>
+        <div class="btns">
+          <a class="btn primary" href="../docs/project-name.pdf">Read the documentation →</a>
+          <a class="btn" href="https://github.com/">Source / files</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" style="padding-top:0">
+    <div class="wrap">
+      <a class="btn" href="index.html">← All projects</a>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <span>© <span id="yr">2026</span> Your Name</span>
+    <span class="links"><a href="mailto:you@example.com">Email</a><a href="https://www.linkedin.com/">LinkedIn</a><a href="https://github.com/">GitHub</a></span>
+  </div>
+</footer>
+<script>{const y=document.getElementById('yr');if(y)y.textContent=new Date().getFullYear();}</script>
+</body>
+</html>
