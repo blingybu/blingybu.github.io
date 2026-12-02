@@ -48,7 +48,7 @@ Check GitHub's "Managing a custom domain for your GitHub Pages site" doc before 
 
 ## Before publishing
 
-- [ ] Replace "Nabu Lally" everywhere (search the folder)
+- [ ] Replace "Your Name" everywhere (search the folder)
 - [ ] Replace `you@example.com` and the LinkedIn/GitHub links
 - [ ] Add `assets/resume.pdf`
 - [ ] Delete placeholder project cards you aren't using
