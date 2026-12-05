@@ -149,13 +149,21 @@ a:focus-visible,.btn:focus-visible{outline:2px solid var(--copper);outline-offse
   display: block;
   margin-top: 4px;
 }
-.card img,
-.cover {                     /* use class="cover" for hero images on project pages */
+/* Card thumbnails: same box as the 16:10 card placeholder */
+.card img {
   width: 100%;
+  height: auto;
   aspect-ratio: 16 / 10;
-  object-fit: cover;         /* crops to fill the box instead of stretching */
-  object-position: center;   /* override per image if the crop cuts something important */
+  object-fit: cover;
   border-radius: 0;
   border-bottom: 1px solid var(--line);
   -webkit-user-drag: none;
+}
+
+/* Project page hero: same box as the 16:8 .slot.wide placeholder */
+img.hero {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 8;
+  object-fit: cover;
 }
