@@ -141,9 +141,9 @@ a:focus-visible,.btn:focus-visible{outline:2px solid var(--copper);outline-offse
   body{font-size:16px}
   .nav a{padding:10px 8px}
 }
-.list.exp li {
-  flex-direction: column;
-  align-items: flex-start;
+.list.exp li > span > span {
+  display: block;
+  margin-top: 4px;
 }
 .list.exp li .ph {
   display: block;
