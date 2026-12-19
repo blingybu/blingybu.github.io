@@ -87,7 +87,7 @@ a:focus-visible,.btn:focus-visible{outline:2px solid var(--copper);outline-offse
 /* Image placeholders — swap each .slot for an <img> */
 .slot{display:grid;place-items:center;text-align:center;padding:16px;background:repeating-linear-gradient(135deg,var(--panel) 0 12px,transparent 12px 24px),var(--panel);border:1px dashed var(--line);border-radius:var(--radius);color:var(--muted);font-family:var(--mono);font-size:13px}
 .card .slot{border:0;border-bottom:1px solid var(--line);border-radius:0;aspect-ratio:16/10}
-.slot.wide{aspect-ratio:16/8}
+.slot.wide{aspect-ratio:16/9}
 .slot.sq{aspect-ratio:4/3}
 
 /* Project page */
@@ -164,6 +164,6 @@ a:focus-visible,.btn:focus-visible{outline:2px solid var(--copper);outline-offse
 img.hero {
   width: 100%;
   height: auto;
-  aspect-ratio: 16 / 8;
+  aspect-ratio: 16 / 9;
   object-fit: cover;
 }
